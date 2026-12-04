@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-date: 2026-10-13
+date: 2026-12-04
 description: ""
 menu:
   sidebar:

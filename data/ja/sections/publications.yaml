@@ -49,6 +49,7 @@ publications:
   paper:
     summary: 
     url: "https://conf.signalprocessing.jp/sips/"
+    slides: "/slides/kojima_sips2026.pdf"
   categories: ["domestic-conference", "2026"]
   tags: ["Domestic Conference", "2026"]
 
@@ -63,6 +64,7 @@ publications:
   paper:
     summary: 
     url: "https://www.greeniot.org/si2forum2026"
+    poster: "/posters/si2_poster_kojima.pdf"
   categories: ["international-conference", "2026"]
   tags: ["International Conference", "2026"]
 
