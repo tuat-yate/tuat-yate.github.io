@@ -19,6 +19,9 @@ jobs:
         hugo-version: 'latest'
         extended: true
 
+    - name: Install Dart Sass
+      run: sudo snap install dart-sass
+
     - name: Update Hugo Modules
       run: hugo mod tidy
 
